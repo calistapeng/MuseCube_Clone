@@ -341,7 +341,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER,STM32F40_41xxx</Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\1-Libraries;..\..\2-start;..\..\3-main;..\..\4-Modules\1.BSP;..\..\4-Modules\2.RTOS;..\..\4-Modules\3.Middleware;..\..\4-Modules\4.Applications;..\..\4-Modules\5.GUI;..\..\4-Modules\6.Lib\Lib_FreeRTOS</IncludePath>
+              <IncludePath>..\1-Libraries;..\2-start;..\3-main;..\4-Modules\1.BSP;..\4-Modules\6.Lib\Lib_FreeRTOS</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -388,397 +388,397 @@
             <File>
               <FileName>misc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\misc.c</FilePath>
+              <FilePath>..\1-Libraries\misc.c</FilePath>
             </File>
             <File>
               <FileName>misc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\misc.h</FilePath>
+              <FilePath>..\1-Libraries\misc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_adc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_adc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_adc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_adc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_adc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_adc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_can.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_can.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_can.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_can.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_can.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_can.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cec.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cec.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cec.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cec.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cec.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cec.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_crc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_crc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_crc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_crc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_crc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_crc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cryp.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cryp.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cryp.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cryp.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cryp.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cryp.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cryp_aes.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cryp_aes.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cryp_aes.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cryp_des.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cryp_des.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cryp_des.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_cryp_tdes.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_cryp_tdes.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_cryp_tdes.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dac.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dac.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dac.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dac.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dac.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dac.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dbgmcu.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dbgmcu.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dbgmcu.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dbgmcu.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dbgmcu.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dbgmcu.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dcmi.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dcmi.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dcmi.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dcmi.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dcmi.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dcmi.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dfsdm.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dfsdm.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dfsdm.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dfsdm.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dfsdm.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dfsdm.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dma.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dma.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dma.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dma.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dma.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dma.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dma2d.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dma2d.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dma2d.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dma2d.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dma2d.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dma2d.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dsi.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dsi.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dsi.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_dsi.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_dsi.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_dsi.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_exti.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_exti.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_exti.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_exti.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_exti.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_exti.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_flash.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_flash.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_flash.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_flash.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_flash.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_flash.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_flash_ramfunc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_flash_ramfunc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_flash_ramfunc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_flash_ramfunc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_flash_ramfunc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_flash_ramfunc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_fmpi2c.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_fmpi2c.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_fmpi2c.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_fmpi2c.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_fmpi2c.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_fmpi2c.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_fsmc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_fsmc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_fsmc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_fsmc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_fsmc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_fsmc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_gpio.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_gpio.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_gpio.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_gpio.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_gpio.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_gpio.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_hash.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_hash.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_hash.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_hash.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_hash.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_hash.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_hash_md5.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_hash_md5.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_hash_md5.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_hash_sha1.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_hash_sha1.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_hash_sha1.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_i2c.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_i2c.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_i2c.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_i2c.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_i2c.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_i2c.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_iwdg.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_iwdg.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_iwdg.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_iwdg.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_iwdg.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_iwdg.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_lptim.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_lptim.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_lptim.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_lptim.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_lptim.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_lptim.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_ltdc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_ltdc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_ltdc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_ltdc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_ltdc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_ltdc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_pwr.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_pwr.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_pwr.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_pwr.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_pwr.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_pwr.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_qspi.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_qspi.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_qspi.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_qspi.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_qspi.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_qspi.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rcc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rcc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rcc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rcc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rcc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rcc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rng.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rng.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rng.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rng.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rng.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rng.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rtc.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rtc.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rtc.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_rtc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_rtc.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_rtc.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_sai.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_sai.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_sai.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_sai.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_sai.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_sai.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_sdio.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_sdio.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_sdio.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_sdio.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_sdio.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_sdio.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_spdifrx.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_spdifrx.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_spdifrx.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_spdifrx.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_spdifrx.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_spdifrx.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_spi.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_spi.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_spi.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_spi.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_spi.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_spi.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_syscfg.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_syscfg.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_syscfg.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_syscfg.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_syscfg.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_syscfg.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_tim.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_tim.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_tim.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_tim.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_tim.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_tim.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_usart.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_usart.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_usart.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_usart.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_usart.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_usart.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_wwdg.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_wwdg.c</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_wwdg.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_wwdg.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\1-Libraries\stm32f4xx_wwdg.h</FilePath>
+              <FilePath>..\1-Libraries\stm32f4xx_wwdg.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -788,62 +788,62 @@
             <File>
               <FileName>arm_common_tables.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\arm_common_tables.h</FilePath>
+              <FilePath>..\2-start\arm_common_tables.h</FilePath>
             </File>
             <File>
               <FileName>arm_const_structs.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\arm_const_structs.h</FilePath>
+              <FilePath>..\2-start\arm_const_structs.h</FilePath>
             </File>
             <File>
               <FileName>arm_cortexM4lf_math.lib</FileName>
               <FileType>4</FileType>
-              <FilePath>..\..\2-start\arm_cortexM4lf_math.lib</FilePath>
+              <FilePath>..\2-start\arm_cortexM4lf_math.lib</FilePath>
             </File>
             <File>
               <FileName>arm_math.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\arm_math.h</FilePath>
+              <FilePath>..\2-start\arm_math.h</FilePath>
             </File>
             <File>
               <FileName>core_cm4.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\core_cm4.h</FilePath>
+              <FilePath>..\2-start\core_cm4.h</FilePath>
             </File>
             <File>
               <FileName>core_cmFunc.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\core_cmFunc.h</FilePath>
+              <FilePath>..\2-start\core_cmFunc.h</FilePath>
             </File>
             <File>
               <FileName>core_cmInstr.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\core_cmInstr.h</FilePath>
+              <FilePath>..\2-start\core_cmInstr.h</FilePath>
             </File>
             <File>
               <FileName>core_cmSimd.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\core_cmSimd.h</FilePath>
+              <FilePath>..\2-start\core_cmSimd.h</FilePath>
             </File>
             <File>
               <FileName>startup_stm32f40_41xxx.s</FileName>
               <FileType>2</FileType>
-              <FilePath>..\..\2-start\startup_stm32f40_41xxx.s</FilePath>
+              <FilePath>..\2-start\startup_stm32f40_41xxx.s</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\stm32f4xx.h</FilePath>
+              <FilePath>..\2-start\stm32f4xx.h</FilePath>
             </File>
             <File>
               <FileName>system_stm32f4xx.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\2-start\system_stm32f4xx.c</FilePath>
+              <FilePath>..\2-start\system_stm32f4xx.c</FilePath>
             </File>
             <File>
               <FileName>system_stm32f4xx.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\2-start\system_stm32f4xx.h</FilePath>
+              <FilePath>..\2-start\system_stm32f4xx.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -853,42 +853,42 @@
             <File>
               <FileName>defines.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\3-main\defines.h</FilePath>
+              <FilePath>..\3-main\defines.h</FilePath>
             </File>
             <File>
               <FileName>main.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\3-main\main.c</FilePath>
+              <FilePath>..\3-main\main.c</FilePath>
             </File>
             <File>
               <FileName>main.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\3-main\main.h</FilePath>
+              <FilePath>..\3-main\main.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_conf.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\3-main\stm32f4xx_conf.h</FilePath>
+              <FilePath>..\3-main\stm32f4xx_conf.h</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_it.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\3-main\stm32f4xx_it.c</FilePath>
+              <FilePath>..\3-main\stm32f4xx_it.c</FilePath>
             </File>
             <File>
               <FileName>stm32f4xx_it.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\3-main\stm32f4xx_it.h</FilePath>
+              <FilePath>..\3-main\stm32f4xx_it.h</FilePath>
             </File>
             <File>
               <FileName>variables.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\3-main\variables.c</FilePath>
+              <FilePath>..\3-main\variables.c</FilePath>
             </File>
             <File>
               <FileName>variables.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\3-main\variables.h</FilePath>
+              <FilePath>..\3-main\variables.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -898,12 +898,12 @@
             <File>
               <FileName>systick_conf.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\4-Modules\1.BSP\systick_conf.c</FilePath>
+              <FilePath>..\4-Modules\1.BSP\systick_conf.c</FilePath>
             </File>
             <File>
               <FileName>systick_conf.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\4-Modules\1.BSP\systick_conf.h</FilePath>
+              <FilePath>..\4-Modules\1.BSP\systick_conf.h</FilePath>
             </File>
           </Files>
         </Group>

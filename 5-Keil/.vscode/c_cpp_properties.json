@@ -7,10 +7,7 @@
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\2-start",
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\3-main",
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\1.BSP",
-                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\2.RTOS",
-                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\3.Middleware",
-                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\4.Applications",
-                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\5.GUI"
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_FreeRTOS"
             ],
             "defines": [
                 "USE_STDPERIPH_DRIVER",
