@@ -920,7 +920,7 @@
           <GroupName>modules/GUI</GroupName>
         </Group>
         <Group>
-          <GroupName>modules/lib/lib_freertos</GroupName>
+          <GroupName>Lib_Freertos</GroupName>
           <Files>
             <File>
               <FileName>atomic.h</FileName>
@@ -1115,7 +1115,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/bsp</GroupName>
+          <GroupName>Lib_LVGL/bsp</GroupName>
           <Files>
             <File>
               <FileName>lv_api_map.h</FileName>
@@ -1165,7 +1165,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/core</GroupName>
+          <GroupName>Lib_LVGL/core</GroupName>
           <Files>
             <File>
               <FileName>lv_disp.c</FileName>
@@ -1320,7 +1320,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/draw</GroupName>
+          <GroupName>Lib_LVG/_draw</GroupName>
           <Files>
             <File>
               <FileName>lv_draw.c</FileName>
@@ -1505,7 +1505,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/extra</GroupName>
+          <GroupName>Lib_LVGL/extra</GroupName>
           <Files>
             <File>
               <FileName>gifdec.c</FileName>
@@ -1875,7 +1875,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/font</GroupName>
+          <GroupName>Lib_LVGL/font</GroupName>
           <Files>
             <File>
               <FileName>Font8.c</FileName>
@@ -2130,7 +2130,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/gpu</GroupName>
+          <GroupName>Lib_LVGL/gpu</GroupName>
           <Files>
             <File>
               <FileName>lv_draw_sdl.c</FileName>
@@ -2255,7 +2255,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/hal</GroupName>
+          <GroupName>Lib_LVGL/hal</GroupName>
           <Files>
             <File>
               <FileName>lv_hal.h</FileName>
@@ -2295,7 +2295,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/misc</GroupName>
+          <GroupName>Lib_LVGL/misc</GroupName>
           <Files>
             <File>
               <FileName>lv_anim.c</FileName>
@@ -2530,7 +2530,7 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>module/Lib_LVGL/widgets</GroupName>
+          <GroupName>Lib_LVGL/widgets</GroupName>
           <Files>
             <File>
               <FileName>lv_arc.c</FileName>
