@@ -7,7 +7,16 @@
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\2-start",
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\3-main",
                 "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\1.BSP",
-                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_FreeRTOS"
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_FreeRTOS",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\bsp",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\core",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\draw",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\extra",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\font",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\gpu",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\hal",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\misc",
+                "c:\\y\\projects\\MuseCube\\MuseCube_Clone\\4-Modules\\6.Lib\\Lib_LVGL\\widgets"
             ],
             "defines": [
                 "USE_STDPERIPH_DRIVER",
