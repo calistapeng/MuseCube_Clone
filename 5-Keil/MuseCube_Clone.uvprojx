@@ -341,7 +341,7 @@
               <MiscControls></MiscControls>
               <Define>USE_STDPERIPH_DRIVER,STM32F40_41xxx</Define>
               <Undefine></Undefine>
-              <IncludePath>..\1-Libraries;..\2-start;..\3-main;..\4-Modules\1.BSP;..\4-Modules\6.Lib\Lib_FreeRTOS;..\4-Modules\6.Lib\Lib_LVGL\bsp;..\4-Modules\6.Lib\Lib_LVGL\core;..\4-Modules\6.Lib\Lib_LVGL\draw;..\4-Modules\6.Lib\Lib_LVGL\extra;..\4-Modules\6.Lib\Lib_LVGL\font;..\4-Modules\6.Lib\Lib_LVGL\gpu;..\4-Modules\6.Lib\Lib_LVGL\hal;..\4-Modules\6.Lib\Lib_LVGL\misc;..\4-Modules\6.Lib\Lib_LVGL\widgets</IncludePath>
+              <IncludePath>..\1-Libraries;..\2-start;..\3-main;..\4-Modules\1.BSP;..\4-Modules\6.Lib\Lib_FreeRTOS;..\4-Modules\6.Lib\Lib_LVGL\bsp;..\4-Modules\6.Lib\Lib_LVGL\core;..\4-Modules\6.Lib\Lib_LVGL\draw;..\4-Modules\6.Lib\Lib_LVGL\extra;..\4-Modules\6.Lib\Lib_LVGL\font;..\4-Modules\6.Lib\Lib_LVGL\gpu;..\4-Modules\6.Lib\Lib_LVGL\hal;..\4-Modules\6.Lib\Lib_LVGL\misc;..\4-Modules\6.Lib\Lib_LVGL\widgets;..\4-Modules\2.Tasks</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -2691,6 +2691,26 @@
               <FileName>lv_textarea.h</FileName>
               <FileType>5</FileType>
               <FilePath>..\4-Modules\6.Lib\Lib_LVGL\widgets\lv_textarea.h</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>module/tasks</GroupName>
+          <Files>
+            <File>
+              <FileName>task_manager.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\4-Modules\2.Tasks\task_manager.c</FilePath>
+            </File>
+            <File>
+              <FileName>task_manager.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\4-Modules\2.Tasks\task_manager.h</FilePath>
+            </File>
+            <File>
+              <FileName>music_task.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\4-Modules\2.Tasks\music_task.c</FilePath>
             </File>
           </Files>
         </Group>
